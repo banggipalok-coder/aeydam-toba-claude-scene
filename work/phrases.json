@@ -1,0 +1,218 @@
+{
+ "duration": 52.28,
+ "frames30": 1568,
+ "source": "silence-align (cost 2.85)",
+ "segments": [
+  [
+   0.220333,
+   1.92337
+  ],
+  [
+   2.09296,
+   3.77867
+  ],
+  [
+   3.97063,
+   4.18271
+  ],
+  [
+   4.47863,
+   4.64083
+  ],
+  [
+   4.79608,
+   6.26496
+  ],
+  [
+   6.4175,
+   9.35029
+  ],
+  [
+   9.71783,
+   12.4284
+  ],
+  [
+   12.8243,
+   15.6445
+  ],
+  [
+   15.8757,
+   17.7157
+  ],
+  [
+   17.9177,
+   19.9243
+  ],
+  [
+   20.2828,
+   20.409
+  ],
+  [
+   20.6211,
+   20.7687
+  ],
+  [
+   20.9809,
+   23.95
+  ],
+  [
+   24.0777,
+   26.5946
+  ],
+  [
+   26.7361,
+   28.0879
+  ],
+  [
+   28.2878,
+   29.2442
+  ],
+  [
+   29.4757,
+   30.9021
+  ],
+  [
+   31.2678,
+   34.2377
+  ],
+  [
+   34.4338,
+   35.2657
+  ],
+  [
+   35.8156,
+   38.1077
+  ],
+  [
+   38.4331,
+   41.5434
+  ],
+  [
+   41.9849,
+   45.2576
+  ],
+  [
+   45.8903,
+   46.7992
+  ],
+  [
+   47.1575,
+   47.9615
+  ],
+  [
+   48.1512,
+   50.0705
+  ],
+  [
+   50.9383,
+   52.28
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Danau tenang ini pernah hampir menghapus manusia dari bumi.",
+   "s": 0.22,
+   "e": 4.183
+  },
+  {
+   "text": "Tujuh puluh empat ribu tahun lalu,",
+   "s": 4.479,
+   "e": 6.265
+  },
+  {
+   "text": "di bawah Danau Toba di Sumatera, sebuah supervulkan meletus.",
+   "s": 6.418,
+   "e": 9.35
+  },
+  {
+   "text": "Ini letusan terbesar dalam dua juta tahun terakhir.",
+   "s": 9.718,
+   "e": 12.428
+  },
+  {
+   "text": "Ribuan kilometer kubik batu dan abu terlempar ke langit.",
+   "s": 12.824,
+   "e": 15.645
+  },
+  {
+   "text": "Abu Toba ditemukan sampai India,",
+   "s": 15.876,
+   "e": 17.716
+  },
+  {
+   "text": "bahkan serpihan kacanya sampai Afrika.",
+   "s": 17.918,
+   "e": 19.924
+  },
+  {
+   "text": "Tanah runtuh membentuk lubang raksasa seratus kilometer,",
+   "s": 20.283,
+   "e": 23.95
+  },
+  {
+   "text": "yang sekarang jadi danau terbesar di Indonesia,",
+   "s": 24.078,
+   "e": 26.595
+  },
+  {
+   "text": "dengan Pulau Samosir di tengahnya.",
+   "s": 26.736,
+   "e": 28.088
+  },
+  {
+   "text": "Langit gelap,",
+   "s": 28.288,
+   "e": 29.244
+  },
+  {
+   "text": "bumi mendingin bertahun-tahun.",
+   "s": 29.476,
+   "e": 30.902
+  },
+  {
+   "text": "Ilmuwan dulu percaya manusia menyusut tinggal beberapa ribu orang saja,",
+   "s": 31.268,
+   "e": 34.238
+  },
+  {
+   "text": "nyaris punah.",
+   "s": 34.434,
+   "e": 35.266
+  },
+  {
+   "text": "Bukti terbaru bilang manusia ternyata bertahan,",
+   "s": 35.816,
+   "e": 38.108
+  },
+  {
+   "text": "alat batu mereka ditemukan di atas dan di bawah lapisan abu Toba.",
+   "s": 38.433,
+   "e": 41.543
+  },
+  {
+   "text": "Jadi kita semua adalah keturunan penyintas supervulkan Indonesia.",
+   "s": 41.985,
+   "e": 45.258
+  },
+  {
+   "text": "Dan Toba belum mati.",
+   "s": 45.89,
+   "e": 46.799
+  },
+  {
+   "text": "Di bawah danau itu,",
+   "s": 47.157,
+   "e": 47.962
+  },
+  {
+   "text": "magma masih ada sampai hari ini.",
+   "s": 48.151,
+   "e": 50.071
+  },
+  {
+   "text": "Jangan lupa follow.",
+   "s": 50.938,
+   "e": 52.28
+  }
+ ]
+}
